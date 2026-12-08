@@ -70,6 +70,7 @@ Standout community servers by traction and activity.
 
 | Server | Description | Lang | Activity | ⭐ |
 |---|---|---|:--:|--:|
+| [GLP1Prices.co](https://github.com/founden-bot/glp1-price-index) | Remote keyless MCP server for daily US GLP-1 cash-pay prices (50 states, HSA/FSA clinics, Zepbound vials) and 89 verified 2027 coverage policies (`https://glp1prices.co/api/mcp`). | HTTP | Active | - |
 | [PostgreSQL](https://github.com/modelcontextprotocol/servers/tree/main/src/postgres) ✅ | Read-only database access with schema inspection. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 92.6k |
 | [Sqlite](https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite) ✅ | Database interaction and business intelligence capabilities. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 92.6k |
 
